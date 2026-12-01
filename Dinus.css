@@ -1,0 +1,45 @@
+body {
+  background-color: #ebf4d9;
+  font-family: Arial;
+  text-align: center;
+  color: darkgreen;
+}
+
+.hatchery {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin: 30px;
+}
+
+.incubator {
+  background-color: lightyellow;
+  border: 10px solid #91b98b;
+  border-radius: 25px;
+  padding: 20px;
+}
+
+.temperature {
+  background: linear-gradient( tomato, gold, lightgreen, lightblue );
+  border: 3px solid darkgreen;
+  border-radius: 30px;
+  padding: 10px;
+  width: 60px;
+  color: black;
+}
+
+.temperature p {
+  padding: 5px;
+}
+
+.information {
+  background-color: darkgreen;
+  color: white;
+  padding: 15px;
+  margin: 20px;
+}
+
+.incubator img:hover {
+  transform: scale(1.1);
+}
